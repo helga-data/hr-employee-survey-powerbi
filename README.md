@@ -74,4 +74,11 @@ Ranks driver questions from lowest to highest `% Agree` against the organization
 
 ## 📸 Dashboard Preview
 
-*(Add screenshots of your 3 report pages here, e.g., `![Executive Overview](images/page1_executive_overview.png)`)*
+### Page 1: Executive Overview
+![Executive Overview](image1.png)
+
+### Page 2: Department & Role Deep Dive
+![Department & Role Deep Dive](image2.png)
+
+### Page 3: Key Drivers & Strategic Focus
+![Key Drivers & Strategic Focus](image3.png)
